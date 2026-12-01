@@ -1,0 +1,14 @@
+{
+  "name": "yald-payroll-tools",
+  "version": "1.0.0",
+  "description": "Calculs de paie courants (coût employeur, net vers brut, budget d'embauche, heures supplémentaires) délégués à l'API publique mon-entreprise de l'Urssaf.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": { "yald-paie": "bin/cli.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/index.test.js" },
+  "license": "MIT",
+  "author": "YALD Partners (https://yald-partners.org/)",
+  "homepage": "https://yald-partners.org/outils/",
+  "keywords": ["paie", "urssaf", "salaire", "cotisations", "coût employeur", "france"]
+}
